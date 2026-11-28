@@ -1,0 +1,22 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.sumeet.originpdf'
+    compileSdk 28
+    defaultConfig {
+        applicationId "com.sumeet.originpdf"
+        minSdk 27
+        targetSdk 27
+        versionCode 3
+        versionName "1.2"
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+dependencies {
+    compileOnly files('libs/ntx-framework-stubs.jar')
+}
+tasks.withType(JavaCompile).configureEach {
+    options.compilerArgs += ['-Xbootclasspath/p:' + file('libs/ntx-framework-stubs.jar').absolutePath]
+}

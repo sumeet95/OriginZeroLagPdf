@@ -1,0 +1,25 @@
+# Build outputs & caches
+.gradle/
+build/
+app/build/
+captures/
+*.apk
+*.ap_
+*.dex
+*.class
+
+# Local downloaded toolchains & Android SDK inside project folder
+gradle-8.5/
+android-sdk/
+dex-tools-v2.4/
+*.zip
+local.properties
+
+# Keep compile-only Netronix stubs, ignore pulled 15MB system framework.jar
+app/libs/ntx-framework.jar
+
+# IDE & OS files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
