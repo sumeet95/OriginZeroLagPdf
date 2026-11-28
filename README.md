@@ -10,6 +10,28 @@ Watch the video demonstration on YouTube Shorts: [OriginZeroLagPdf Demo](https:/
 
 ---
 
+## Download & Install APK on MobiScribe Origin
+
+### 1. Download the Release APK
+1. Go to the **Releases** section on the right side of the repository page (or open `https://github.com/sumeet95/OriginZeroLagPdf/releases`).
+2. Open the latest release (`v2.1`) and download the attached `.apk` file under **Assets** (for example, `OriginZeroLagPdf-v2.1.apk` or `app-debug.apk`).
+
+### 2. Transfer & Install on Your MobiScribe Origin
+
+#### Option A: Transfer via USB Cable or File Manager
+1. Connect your **MobiScribe Origin** to your computer via USB and set the USB mode on the device to **File Transfer (MTP)**, or place the `.apk` on a microSD card / cloud drive accessible from the Origin.
+2. Copy the downloaded `.apk` into the Origin's `Download` folder (or microSD card).
+3. On the MobiScribe Origin, open the built-in **File Manager** / **Files** app and navigate to `Download`.
+4. Tap the `.apk` file to install it. If Android prompts you to allow app installs from unknown sources for your file manager or browser, grant permission and tap **Install**.
+
+#### Option B: Install Over ADB from Your Computer
+1. Enable **USB Debugging** on the MobiScribe Origin under **Settings → System → Developer options** (or connect over ADB Wi-Fi if already paired).
+2. Open PowerShell or a terminal in the folder containing the downloaded `.apk` and run:
+   ```powershell
+   adb install -r OriginZeroLagPdf-v2.1.apk
+
+---
+
 ## Architecture & Hardware Integration
 
 ### 1. Compile-Only Stubs vs. Runtime OEM Framework
@@ -56,3 +78,5 @@ app/
         ├── NtxEinkBridge.java         # Netronix E-Ink permission & refresh helpers
         ├── EinkIconDrawable.java      # Custom Canvas vector icons with active-state inversion
         └── PdfExportProvider.java     # Zero-dependency ContentProvider for Android 8.1 file sharing
+
+
